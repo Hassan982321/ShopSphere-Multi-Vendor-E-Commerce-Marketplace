@@ -1,0 +1,193 @@
+# Pakistan administrative locations for ShopSphere: Province / District / Tehsil / City.
+# Compiled for ShopSphere from the administrative units used by the Pakistan Bureau of Statistics (2023
+# census) and provincial notifications up to 2023 (new districts such as Murree, Talagang, Wazirabad,
+# Kot Addu, Taunsa, Keamari, Hub, Usta Muhammad, Upper/Lower Chitral, Upper/Lower Dir, Upper/Lower
+# Kohistan, Kolai Palas and Upper/Lower South Waziristan). Boundaries change; edit this file and run
+#   python tools/build_pk_locations.py
+# to regenerate packages/shopsphere_core/assets/pk_locations.json.
+#
+# Format:   District: Tehsil, Tehsil, ...  [| Extra city, Extra city]  [| =City (only these cities)]
+#           Cities default to the tehsil towns plus any extras.
+
+## Punjab
+Lahore: Lahore City, Lahore Cantonment, Model Town, Raiwind, Shalimar, Allama Iqbal Town, Wagah | =Lahore, Raiwind
+Kasur: Kasur, Chunian, Pattoki, Kot Radha Kishan | Mustafabad, Khudian
+Sheikhupura: Sheikhupura, Ferozewala, Muridke, Safdarabad, Sharaqpur | Farooqabad
+Nankana Sahib: Nankana Sahib, Sangla Hill, Shah Kot
+Gujranwala: Gujranwala City, Gujranwala Saddar, Kamoke, Nowshera Virkan | =Gujranwala, Kamoke, Nowshera Virkan, Ghakhar Mandi
+Wazirabad: Wazirabad, Alipur Chatha
+Sialkot: Sialkot, Daska, Pasrur, Sambrial
+Narowal: Narowal, Shakargarh, Zafarwal
+Gujrat: Gujrat, Kharian, Sarai Alamgir, Jalalpur Jattan | Lalamusa, Dinga
+Mandi Bahauddin: Mandi Bahauddin, Malakwal, Phalia
+Hafizabad: Hafizabad, Pindi Bhattian
+Rawalpindi: Rawalpindi, Gujar Khan, Kahuta, Kallar Syedan, Taxila | Wah Cantt
+Murree: Murree, Kotli Sattian
+Attock: Attock, Fateh Jang, Hasan Abdal, Hazro, Jand, Pindi Gheb
+Chakwal: Chakwal, Choa Saidan Shah, Kallar Kahar
+Talagang: Talagang, Lawa
+Jhelum: Jhelum, Dina, Pind Dadan Khan, Sohawa
+Sargodha: Sargodha, Bhalwal, Bhera, Kot Momin, Sahiwal, Shahpur, Sillanwali
+Khushab: Khushab, Noorpur Thal, Quaidabad, Naushera | Jauharabad
+Mianwali: Mianwali, Isa Khel, Piplan
+Bhakkar: Bhakkar, Darya Khan, Kaloorkot, Mankera
+Faisalabad: Faisalabad City, Faisalabad Saddar, Chak Jhumra, Jaranwala, Samundri, Tandlianwala | =Faisalabad, Chak Jhumra, Jaranwala, Samundri, Tandlianwala
+Toba Tek Singh: Toba Tek Singh, Gojra, Kamalia, Pir Mahal
+Jhang: Jhang, Ahmadpur Sial, Athara Hazari, Shorkot, Mandi Shah Jeewna
+Chiniot: Chiniot, Bhowana, Lalian
+Sahiwal: Sahiwal, Chichawatni
+Okara: Okara, Depalpur, Renala Khurd | Haveli Lakha
+Pakpattan: Pakpattan, Arifwala
+Multan: Multan City, Multan Saddar, Jalalpur Pirwala, Shujabad | =Multan, Jalalpur Pirwala, Shujabad
+Khanewal: Khanewal, Jahanian, Kabirwala, Mian Channu
+Lodhran: Lodhran, Dunyapur, Kahror Pacca
+Vehari: Vehari, Burewala, Mailsi
+Dera Ghazi Khan: Dera Ghazi Khan, Kot Chutta, Koh-e-Suleman
+Taunsa: Taunsa, Vehova
+Muzaffargarh: Muzaffargarh, Alipur, Jatoi
+Kot Addu: Kot Addu, Chowk Sarwar Shaheed
+Layyah: Layyah, Chaubara, Karor Lal Esan
+Rajanpur: Rajanpur, Jampur, Rojhan
+Bahawalpur: Bahawalpur City, Bahawalpur Saddar, Ahmadpur East, Hasilpur, Khairpur Tamewali, Yazman | =Bahawalpur, Ahmadpur East, Hasilpur, Khairpur Tamewali, Yazman
+Bahawalnagar: Bahawalnagar, Chishtian, Fort Abbas, Haroonabad, Minchinabad
+Rahim Yar Khan: Rahim Yar Khan, Khanpur, Liaquatpur, Sadiqabad
+
+## Sindh
+Karachi Central: Gulberg, Liaquatabad, Nazimabad, New Karachi, North Nazimabad | =Karachi
+Karachi East: Ferozabad, Gulshan-e-Iqbal, Gulzar-e-Hijri, Jamshed Quarters | =Karachi
+Karachi South: Aram Bagh, Civil Lines, Garden, Lyari, Saddar | =Karachi
+Karachi West: Manghopir, Mominabad, Orangi | =Karachi
+Keamari: Baldia, Harbour, Keamari, Maripur, SITE | =Karachi
+Korangi: Korangi, Landhi, Model Colony, Shah Faisal | =Karachi
+Malir: Airport, Bin Qasim, Gadap, Ibrahim Hyderi, Murad Memon, Shah Mureed | =Karachi
+Hyderabad: Hyderabad City, Hyderabad Rural, Latifabad, Qasimabad | =Hyderabad
+Jamshoro: Kotri, Manjhand, Sehwan, Thano Bula Khan | Jamshoro
+Matiari: Matiari, Hala, Saeedabad
+Tando Allahyar: Tando Allahyar, Chamber, Jhando Mari
+Tando Muhammad Khan: Tando Muhammad Khan, Bulri Shah Karim, Tando Ghulam Hyder
+Thatta: Thatta, Ghorabari, Keti Bandar, Mirpur Sakro
+Sujawal: Sujawal, Jati, Kharo Chan, Mirpur Bathoro, Shah Bandar
+Badin: Badin, Matli, Shaheed Fazil Rahu, Talhar, Tando Bago
+Mirpur Khas: Mirpur Khas, Digri, Hussain Bux Mari, Jhuddo, Kot Ghulam Muhammad, Shujabad, Sindhri
+Umerkot: Umerkot, Kunri, Pithoro, Samaro
+Tharparkar: Mithi, Chachro, Dahli, Diplo, Islamkot, Kaloi, Nagarparkar
+Sanghar: Sanghar, Jam Nawaz Ali, Khipro, Shahdadpur, Sinjhoro, Tando Adam
+Shaheed Benazirabad: Nawabshah, Daur, Qazi Ahmed, Sakrand
+Naushahro Feroze: Naushahro Feroze, Bhiria, Kandiaro, Mehrabpur, Moro
+Khairpur: Khairpur, Faiz Ganj, Gambat, Kingri, Kot Diji, Mirwah, Nara, Sobho Dero
+Sukkur: Sukkur City, New Sukkur, Pano Aqil, Rohri, Salehpat | =Sukkur, Pano Aqil, Rohri, Salehpat
+Ghotki: Mirpur Mathelo, Daharki, Ghotki, Khangarh, Ubauro
+Shikarpur: Shikarpur, Garhi Yasin, Khanpur, Lakhi
+Larkana: Larkana, Bakrani, Dokri, Ratodero
+Kambar Shahdadkot: Kambar, Miro Khan, Nasirabad, Qubo Saeed Khan, Shahdadkot, Sijawal Junejo, Warah
+Jacobabad: Jacobabad, Garhi Khairo, Thul
+Kashmore: Kandhkot, Kashmore, Tangwani
+Dadu: Dadu, Johi, Khairpur Nathan Shah, Mehar
+
+## Khyber Pakhtunkhwa
+Peshawar: Peshawar City, Shah Alam, Mathra, Chamkani, Badbher, Hassan Khel | =Peshawar
+Charsadda: Charsadda, Shabqadar, Tangi
+Nowshera: Nowshera, Pabbi, Jehangira | Risalpur
+Khyber: Jamrud, Landi Kotal, Bara, Mula Gori
+Mohmand: Ghallanai, Ekka Ghund, Halimzai, Pindiali, Prang Ghar, Safi, Upper Mohmand
+Mardan: Mardan, Katlang, Takht Bhai, Rustam, Garhi Kapura
+Swabi: Swabi, Lahor, Razar, Topi
+Kohat: Kohat, Lachi, Gumbat, Darra Adam Khel
+Hangu: Hangu, Tall
+Karak: Karak, Banda Daud Shah, Takht-e-Nasrati
+Orakzai: Kalaya, Ismailzai, Lower Orakzai, Upper Orakzai, Central Orakzai | =Kalaya
+Kurram: Upper Kurram, Lower Kurram, Central Kurram | =Parachinar, Sadda
+Bannu: Bannu, Domel, Kakki, Miryan, Baka Khel
+Lakki Marwat: Lakki Marwat, Serai Naurang, Bettani
+North Waziristan: Miranshah, Mir Ali, Razmak, Datta Khel, Spinwam, Shewa, Ghulam Khan, Dossali, Garyum
+Dera Ismail Khan: Dera Ismail Khan, Daraban, Kulachi, Paharpur, Paroa
+Tank: Tank, Jandola
+Upper South Waziristan: Ladha, Makeen, Sararogha, Sarwakai
+Lower South Waziristan: Wana, Birmal, Toi Khulla, Shakai
+Abbottabad: Abbottabad, Havelian, Lora, Lower Tanawal
+Haripur: Haripur, Ghazi, Khanpur
+Mansehra: Mansehra, Balakot, Baffa Pakhal, Darband, Oghi
+Battagram: Battagram, Allai
+Torghar: Judba, Khander, Daur Maira | =Judba
+Upper Kohistan: Dassu, Harban, Kandia, Seo
+Lower Kohistan: Pattan, Bankad
+Kolai Palas: Palas, Kolai
+Swat: Babuzai, Barikot, Kabal, Matta, Khwaza Khela, Bahrain, Charbagh | =Mingora, Saidu Sharif, Barikot, Kabal, Matta, Khwaza Khela, Bahrain, Kalam
+Shangla: Alpuri, Bisham, Chakesar, Martung, Puran
+Buner: Daggar, Gagra, Khudu Khel, Mandanr, Totalai, Chagharzai, Gadezai
+Malakand: Batkhela, Dargai, Thana
+Lower Dir: Timergara, Adenzai, Lal Qilla, Samar Bagh, Munda, Khall, Balambat
+Upper Dir: Dir, Wari, Barawal, Kalkot
+Bajaur: Khar, Mamund, Salarzai, Nawagai, Utmankhel, Barang, Chamarkand
+Lower Chitral: Chitral, Drosh
+Upper Chitral: Mastuj, Torkhow, Mulkhow | =Booni, Mastuj
+
+## Balochistan
+Quetta: Quetta City, Quetta Saddar, Panjpai | =Quetta
+Pishin: Pishin, Barshore, Huramzai, Karezat, Saranan
+Killa Abdullah: Gulistan, Killa Abdullah, Dobandi
+Chaman: Chaman
+Ziarat: Ziarat, Sinjawi
+Harnai: Harnai, Shahrag
+Loralai: Loralai, Mekhtar
+Duki: Duki
+Musakhel: Musakhel, Kingri
+Barkhan: Barkhan
+Killa Saifullah: Killa Saifullah, Muslim Bagh, Loiband
+Zhob: Zhob, Kashatu
+Sherani: Sherani
+Sibi: Sibi, Kutmandai
+Lehri: Lehri, Bhag
+Kohlu: Kohlu, Kahan, Maiwand
+Dera Bugti: Dera Bugti, Sui, Phelawagh
+Nasirabad: Dera Murad Jamali, Tamboo, Chattar
+Jaffarabad: Dera Allah Yar, Jhat Pat
+Usta Muhammad: Usta Muhammad, Gandakha
+Sohbatpur: Sohbatpur
+Jhal Magsi: Jhal Magsi, Gandawa
+Kachhi: Dhadar, Mach, Balanari
+Kalat: Kalat, Mangochar, Johan
+Surab: Surab, Gidar
+Mastung: Mastung, Dasht, Kardigap
+Khuzdar: Khuzdar, Wadh, Zehri, Nal, Moola, Karakh
+Awaran: Awaran, Mashkai, Jhal Jhao
+Lasbela: Uthal, Bela, Lakhra, Liari
+Hub: Hub, Sonmiani, Gaddani, Dureji
+Kharan: Kharan, Sar-e-Kharan
+Washuk: Washuk, Besima, Mashkhel
+Chagai: Dalbandin, Nokkundi, Taftan, Chagai
+Nushki: Nushki
+Panjgur: Panjgur, Gichk, Paroom
+Kech: Turbat, Tump, Mand, Buleda, Dasht
+Gwadar: Gwadar, Pasni, Ormara, Jiwani
+
+## Islamabad Capital Territory
+Islamabad: Islamabad City, Islamabad Rural | =Islamabad
+
+## Gilgit-Baltistan
+Gilgit: Gilgit, Danyor, Juglot
+Nagar: Nagar, Chalt
+Hunza: Aliabad, Gojal | Karimabad
+Ghizer: Gahkuch, Punial, Ishkoman
+Gupis-Yasin: Gupis, Yasin
+Diamer: Chilas
+Darel: Darel
+Tangir: Tangir
+Astore: Astore, Shounter
+Skardu: Skardu, Gamba
+Roundu: Roundu
+Shigar: Shigar
+Kharmang: Kharmang, Tolti
+Ghanche: Khaplu, Mashabrum, Keris
+
+## Azad Jammu and Kashmir
+Muzaffarabad: Muzaffarabad, Pattika
+Neelum: Athmuqam, Sharda
+Hattian Bala: Hattian Bala, Chikar, Leepa
+Bagh: Bagh, Dhirkot, Harigal
+Haveli: Forward Kahuta, Khurshidabad
+Poonch: Rawalakot, Hajira, Abbaspur, Thorar
+Sudhnoti: Pallandri, Trarkhal, Mang, Baloch
+Kotli: Kotli, Fatehpur Thakiala, Sehnsa, Khuiratta, Charhoi
+Mirpur: Mirpur, Dadyal
+Bhimber: Bhimber, Barnala, Samahni
